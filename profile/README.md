@@ -1,24 +1,12 @@
-# Systematic Index Partners
+# SIP Global
 
-_Tota Ad Manum · Everything's Within Reach_
+**Reference Price For Specialty Commodities.**
 
-## Overview
+SIP Global publishes daily benchmark indices for specialty commodities: spices, tea, coffee, botanicals, nuts and the freight that moves them. Every index has a public methodology, a publication calendar and a correction policy.
 
-Bringing structure to overlooked markets that move the world.
+- Indices: https://sipglobally.com/indices/
+- Governance and methodology (DOI 10.5281/zenodo.24517110): https://sipglobally.com/indices/governance/
+- Publication calendar: https://sipglobally.com/indices/governance/calendar/
+- Markets and order book: https://sipglobally.com/markets/
 
-Where markets lack structure, we build it. We apply systematic rigor and modern trading standards to create the conditions for transparent pricing, real liquidity, and durable market function. Our approach is disciplined, our methods are quantitative, and our focus is the liquidity that makes markets work.
-
-We bring liquidity to physical markets that the world overlooks.
-
-## Public Indicies
-
-Coming soon...
-
-## Private Repositories
-
-[Employee Access](https://github.com/Systematic-Index-Partners/appendix-private/tree/main)
-
-## Contact
-
-+ Web: [https://sipglobally.com](https://sipglobally.com)
-+ Phone: +1 (587) 873-1874 (CAN)
+Based in Calgary, Alberta. Follow on [LinkedIn](https://www.linkedin.com/company/sipglobal) and [X](https://x.com/SIPGlobally).
