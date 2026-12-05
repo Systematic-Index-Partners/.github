@@ -9,4 +9,4 @@ SIP Global publishes daily benchmark indices for specialty commodities: spices, 
 - Publication calendar: https://sipglobally.com/indices/governance/calendar/
 - Markets and order book: https://sipglobally.com/markets/
 
-Based in Calgary, Alberta. Follow on [LinkedIn](https://www.linkedin.com/company/sipglobal) and [X](https://x.com/SIPGlobally).
+Based in Calgary, Alberta. Follow on [LinkedIn](https://www.linkedin.com/company/sipglobal)
